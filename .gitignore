@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+memory/src/config/config.yaml
+**/*secret*
+**/*credentials*
+
+# ROS and native build output
+build/
+devel/
+install/
+log/
+*.bag
+*.db3
+*.launch.xml
+FAST_LIO_LOCALIZATION_HUMANOID/FAST_LIO/Log/
+
+# Runtime datasets and generated indexes (regenerate from your own rosbag)
+memory/data/images/
+memory/data/*.json
+memory/data/db/
+FAST_LIO_LOCALIZATION_HUMANOID/data/*.ply
+FAST_LIO_LOCALIZATION_HUMANOID/data/*.pcd
+
+# Local analysis/editor output
+graphify-out/
+.graphify_*.json
+.vscode/
+.tours/
+
+# Large upstream demo media; source code and Markdown docs remain tracked
+FAST_LIO_LOCALIZATION_HUMANOID/doc/**/*.gif
+FAST_LIO_LOCALIZATION_HUMANOID/doc/**/*.mp4
+FAST_LIO_LOCALIZATION_HUMANOID/FAST_LIO/doc/**/*.gif
+FAST_LIO_LOCALIZATION_HUMANOID/FAST_LIO/doc/**/*.mp4
+FAST_LIO_LOCALIZATION_HUMANOID/FAST_LIO/doc/**/*.pdf

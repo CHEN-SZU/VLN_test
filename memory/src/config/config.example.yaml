@@ -1,0 +1,24 @@
+# Copy this file to config.yaml and set the values through environment variables.
+database:
+  path: "../data/vector_database.json"
+
+embedding:
+  model_id: "mixedbread-ai/mxbai-embed-large-v1"
+  device: "auto"
+
+openai:
+  api_key: "${OPENAI_API_KEY}"
+  api_base: "${OPENAI_API_BASE}"
+  model: "gpt-4o-2024-11-20"
+  temperature: 0.3
+  max_tokens: 300
+
+ros:
+  map_frame: "map"
+  robot_frame: "pelvis"
+  goal_tolerance: 0.5
+  move_base_timeout: 10.0
+
+retrieval:
+  top_k: 5
+  similarity_threshold: 0.5
